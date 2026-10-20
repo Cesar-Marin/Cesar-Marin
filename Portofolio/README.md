@@ -40,7 +40,8 @@ JavaScript, TypeScript, Python, Java, COBOL74, SQL, PostgreSQL, React, Node.js, 
 ## 🎓 Educación
 **Ingeniería en Desarrollo de Software**  
 Universidad Virtual del Estado de Guanajuato (UVEG)
-
+Evidencia UVEG
+Repositorio utilizado para el Reto 2 de la Unidad 2.
 ---
 
 ## 🌐 Portafolio
